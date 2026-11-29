@@ -2,7 +2,7 @@
 
 A marketing-research survey analysis of apparel at the Case Western Reserve University (CWRU) bookstore: who says they will buy bookstore clothing, what they want, what they will pay, and which promotions move them.
 
-Group project for a CWRU marketing research course; Ravi led the data analysis (the cleaning, modeling and analysis notebooks in this repo).
+Group project for a CWRU marketing research course.
 
 ## The question
 
